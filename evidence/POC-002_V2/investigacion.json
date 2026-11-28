@@ -1,0 +1,47 @@
+{
+  "product_id": "POC-002",
+  "product_name": "Eukanuba Perro Adulto Raza Grande x15Kg",
+  "marca_verificada": "EUKANUBA",
+  "identidad_confirmada": true,
+  "especie": "Canina",
+  "etapa_de_vida": "Perros adultos de más de 12 meses de edad en razas grandes o 24 meses para razas gigantes",
+  "presentaciones_verificadas": [
+    "15Kg",
+    "3Kg"
+  ],
+  "atributos_verificados": [
+    "Alimento balanceado completo para perros adultos de razas grandes y gigantes",
+    "Recomendado para perros que en su etapa adulta pesan más de 25 kg (razas grandes) o más de 50 kg (razas gigantes)",
+    "Tecnología DentaDefense para reducir la formación de sarro",
+    "Aporte de glucosamina natural proveniente de harina de subproductos de pollo"
+  ],
+  "ingredientes": "Harina de subproductos de pollo (fuente natural de glucosamina), harina de maíz, trigo integral molido, sorgo integral molido, cebada integral molida, grasa de pollo, harina de pescado, pulpa de remolacha seca, sabor natural a cerdo y/o pollo (hidrolizado de subproductos de cerdo y/o pollo), producto de huevo seco, cloruro de potasio, sal, politrifosfato de sodio, vitaminas (suplemento de vitamina E, ácido ascórbico, beta caroteno, acetato de vitamina A, pantotenato de calcio, biotina, suplemento de vitamina B12, mononitrato de tiamina (fuente de vitamina B1), niacina, suplemento de riboflavina (fuente de vitamina B2), hidrocloruro de piridoxina (fuente de vitamina B6), suplemento de vitamina D3, ácido fólico), minerales (sulfato ferroso, óxido de zinc, sulfato de manganeso, sulfato de cobre, óxido manganoso, iodato de calcio, carbonato de cobalto), semillas de lino molidas, cloruro de colina, antioxidantes (BHA y BHT), fructooligosacáridos, DL-metionina.",
+  "composicion_nutricional": "Proteína Cruda (mín.): 22%; Extracto Etéreo (mín.): 12%; Fibra Cruda (máx.): 5%; Minerales (máx.): 8,5%; Humedad (máx.): 10%; Calcio (mín.): 0,9%, (máx.): 1,5%; Fósforo (mín.): 0,7%, (máx.): 1,2%. Valor Energético promedio: 3.567,7 kcal/kg.",
+  "beneficios_verificados": [
+    "Cuerpo: Proteínas animales para promover músculos fuertes y sin grasa (Declaración del fabricante: Clínicamente comprobado)",
+    "Energía: Los carbohidratos proveen energía que ayuda a mantener niveles de actividad saludables (Declaración del fabricante: Clínicamente comprobado)",
+    "Piel y Pelaje: Niveles óptimos de ácidos grasos Omega 6 y Omega 3 para promover la salud de la piel y el pelaje (Declaración del fabricante: Clínicamente comprobado)",
+    "Mente: El DHA ayuda nutricionalmente al desarrollo saludable del cerebro (Declaración del fabricante: Clínicamente comprobado)",
+    "Dientes limpios y encías saludables: DentaDefense reduce la formación de sarro en hasta un 55% en 28 días (Declaración del fabricante: Clínicamente comprobado)"
+  ],
+  "recomendaciones_del_fabricante": "Guía de alimentación diaria según peso del perro (kg) - Gramos/día: 25 kg: 285 g; 30 kg: 325 g; 35 kg: 365 g; 40 kg: 405 g; 45 kg: 440 g; 50 kg: 475 g; 55 kg: 510 g; 60 kg: 545 g; 65 kg: 580 g; 70 kg: 615 g.",
+  "fuentes_consultadas": [
+    {
+      "url": "https://www.eukanuba.com/arg/products/adult-dog-food/eukanuba-adult-large-breed",
+      "nombre_fuente": "Sitio Oficial Eukanuba Argentina",
+      "tipo_fuente": "Sitio web oficial del fabricante",
+      "hallazgos_respaldados": "Identidad del producto, presentaciones disponibles (15Kg y 3Kg), descripción, lista completa de ingredientes, análisis garantizado, valor energético, beneficios específicos con tecnología DentaDefense y tabla de guía de alimentación diaria."
+    }
+  ],
+  "datos_faltantes": [
+    "Título SEO (title tag) y meta descripción optimizados"
+  ],
+  "contradicciones": [],
+  "nivel_confianza": "ALTO",
+  "estado_investigacion": "VERIFICADO",
+  "requiere_revision_humana": false,
+  "motivo_decision": "Se ha consultado y extraído exitosamente toda la información técnica, nutricional, de ingredientes, beneficios y pautas de alimentación directamente desde el sitio web oficial de Eukanuba Argentina, confirmando plenamente la identidad del producto y permitiendo una optimización completa.",
+  "accion_recomendada": "OPTIMIZAR",
+  "intentos_fallidos": [],
+  "informacion_suficiente": true
+}

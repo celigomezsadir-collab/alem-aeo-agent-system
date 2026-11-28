@@ -1,0 +1,15 @@
+{
+  "run_id": "90d3cfb23a324e78a2e9e3f7092c8006",
+  "fecha": "2026-11-28T15:22:43-03:00",
+  "product_id": "POC-001",
+  "product_name": "Eukanuba Gato Cachorro",
+  "agentes_ejecutados": [
+    "AEO Auditor",
+    "Product Researcher"
+  ],
+  "estado_final": "REVISION_HUMANA",
+  "publicacion_autorizada": false,
+  "aeo_score_inicial": 60,
+  "estado_investigacion": "INSUFICIENTE",
+  "motivo": "No existe evidencia oficial válida en la URL provista para respaldar los atributos técnicos, ingredientes o composición de 'Eukanuba Gato Cachorro', ya que la URL apunta a un producto de perros. Se detectaron contradicciones e inconsistencias críticas."
+}

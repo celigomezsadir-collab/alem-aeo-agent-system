@@ -1,0 +1,44 @@
+{
+  "product_id": "POC-003",
+  "product_name": "Royal Canin Exigent",
+  "scores": {
+    "identificacion": 5,
+    "atributos": 5,
+    "descripcion": 0,
+    "intencion_busqueda": 0,
+    "preguntas_frecuentes": 0,
+    "metadatos_seo": 0
+  },
+  "aeo_score_total": 10,
+  "clasificacion": "DEFICIENTE",
+  "justificacion_por_dimension": {
+    "identificacion": "Se cuenta con el nombre base 'Royal Canin Exigent' y la presentación de 1,5 kg, pero la marca está vacía (aunque implícita en el nombre) y no se especifica el subtipo exacto de Exigent para gatos (Aromatic, Savour o Protein), lo que genera ambigüedad para las entidades de búsqueda.",
+    "atributos": "Solo se registra la presentación de 1,5 kg. Faltan por completo atributos críticos para alimentos balanceados de mascotas, como especie, etapa de vida, ingredientes principales, análisis garantizado y guías de alimentación.",
+    "descripcion": "La descripción actual está completamente vacía, por lo que no aporta valor semántico ni estructura para motores de búsqueda tradicionales o de respuesta basada en IA.",
+    "intencion_busqueda": "Al carecer de contenido y especificaciones, la ficha no responde a ninguna intención de búsqueda transaccional, informacional o comparativa relacionada con la alimentación de gatos quisquillosos.",
+    "preguntas_frecuentes": "No se incluye ninguna sección de preguntas frecuentes ni datos estructurados de tipo FAQ, esenciales para el posicionamiento en motores de respuesta (AEO).",
+    "metadatos_seo": "El título SEO y la meta descripción actuales están totalmente vacíos, lo que impide la optimización para CTR en motores de búsqueda."
+  },
+  "fortalezas": [
+    "El nombre del producto identifica claramente la línea principal y la presentación disponible (1,5 kg)."
+  ],
+  "debilidades": [
+    "Ausencia total de descripción, metadatos SEO y preguntas frecuentes.",
+    "Falta de especificación sobre el subtipo de la gama Exigent (Aromatic Attraction, Savour Sensation o Protein Exigent).",
+    "Falta de marca explícita en el campo correspondiente."
+  ],
+  "datos_faltantes": [
+    "Marca",
+    "Subtipo de producto (Aromatic, Savour o Protein)",
+    "Descripción del producto",
+    "Título SEO",
+    "Meta descripción",
+    "Atributos nutricionales y guía de alimentación"
+  ],
+  "inconsistencias": [
+    "La categoría indica 'ALIMENTOS FELINOS > ROYAL CANIN LINEA SIZE', lo cual es incorrecto ya que la línea Exigent pertenece a la categoría de nutrición por preferencias (Care / Diagnostic / Breed / Size), no a la línea Size (Mini, Medium, Maxi)."
+  ],
+  "requiere_investigacion": true,
+  "motivo_decision": "La ficha presenta un estado crítico de información faltante (descripción vacía, metadatos ausentes) y una inconsistencia en la categorización. Además, el nombre 'Royal Canin Exigent' es genérico para gatos y requiere determinar cuál de las tres subvariedades corresponde exactamente según el catálogo oficial para evitar desinformar al usuario.",
+  "accion_recomendada": "INVESTIGAR"
+}

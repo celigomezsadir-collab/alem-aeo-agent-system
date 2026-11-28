@@ -1,0 +1,15 @@
+{
+  "run_id": "7a65a54cdd84467d8c72b6d9a263aa3e",
+  "fecha": "2026-11-28T15:18:54-03:00",
+  "product_id": "POC-003",
+  "product_name": "Royal Canin Exigent",
+  "agentes_ejecutados": [
+    "AEO Auditor",
+    "Product Researcher"
+  ],
+  "estado_final": "REVISION_HUMANA",
+  "publicacion_autorizada": false,
+  "aeo_score_inicial": 10,
+  "estado_investigacion": "AMBIGUO",
+  "motivo": "El nombre 'Royal Canin Exigent' es ambiguo y genérico para el mercado felino, ya que se divide en al menos tres subvariedades distintas (Aromatic, Savour, Protein) sin que la ficha aporte el subtipo comercial exacto de 1,5 kg comercializado en Argentina. No se pudo obtener evidencia oficial válida en la web durante la investigación automatizada."
+}

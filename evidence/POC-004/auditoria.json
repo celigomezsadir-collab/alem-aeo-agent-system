@@ -1,0 +1,36 @@
+{
+  "product_id": "POC-004",
+  "product_name": "Eukanuba Perro Adulto Raza Grande x15Kg",
+  "scores": {
+    "identificacion": 15,
+    "atributos": 20,
+    "descripcion": 20,
+    "intencion_busqueda": 20,
+    "preguntas_frecuentes": 15,
+    "metadatos_seo": 10
+  },
+  "aeo_score_total": 100,
+  "clasificacion": "OPTIMIZADO",
+  "justificacion_por_dimension": {
+    "identificacion": "La ficha identifica claramente el nombre comercial, marca, categoría, presentaciones y cuenta con una URL de fuente oficial válida.",
+    "atributos": "Se detallan de forma exhaustiva los ingredientes, la composición nutricional porcentual exacta, los valores energéticos y las presentaciones disponibles.",
+    "descripcion": "La descripción está estructurada con etiquetas HTML semánticas (h2, h3, ul, li, strong), presenta los beneficios principales desglosados y la guía de alimentación clara.",
+    "intencion_busqueda": "Aborda de manera precisa tanto la intención transaccional como la informacional, cubriendo destinatarios, beneficios funcionales y recomendaciones de uso para dueños de perros de raza grande.",
+    "preguntas_frecuentes": "Incluye 4 preguntas frecuentes estructuradas directamente en formato JSON dentro de la fuente, respondiendo dudas clave sobre edad/peso, DentaDefense, salud articular y porciones.",
+    "metadatos_seo": "Título SEO optimizado con la marca, producto, peso y marca de la tienda ('Veterinaria Alem'). Meta descripción concisa, atractiva y dentro de los rangos de caracteres recomendados."
+  },
+  "fortalezas": [
+    "Estructura HTML semántica impecable y rica en entidades.",
+    "Información nutricional y lista de ingredientes completa y transparente.",
+    "Sección de preguntas frecuentes (FAQs) incorporada directamente, ideal para motores de respuesta basados en IA (AEO).",
+    "Guía de alimentación detallada y desglosada por rangos de peso."
+  ],
+  "debilidades": [
+    "No se detectan debilidades críticas en la ficha proporcionada."
+  ],
+  "datos_faltantes": [],
+  "inconsistencias": [],
+  "requiere_investigacion": false,
+  "motivo_decision": "La ficha de producto cuenta con un nivel de completitud, estructura semántica y optimización técnica sobresaliente, alcanzando la puntuación máxima de 100 puntos en la rúbrica AEO/SEO.",
+  "accion_recomendada": "CONSERVAR"
+}

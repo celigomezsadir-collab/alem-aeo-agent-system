@@ -1,0 +1,12 @@
+{
+  "run_id": "4d5153b9aab449fb833f34eb330ce556",
+  "fecha": "2026-11-28T15:29:37-03:00",
+  "product_id": "POC-004",
+  "product_name": "Eukanuba Perro Adulto Raza Grande x15Kg",
+  "agentes_ejecutados": [
+    "AEO Auditor"
+  ],
+  "estado_final": "ERROR_CONTROLADO",
+  "publicacion_autorizada": false,
+  "motivo": "KeyError"
+}

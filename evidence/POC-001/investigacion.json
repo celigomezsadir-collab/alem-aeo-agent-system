@@ -1,0 +1,46 @@
+{
+  "product_id": "POC-001",
+  "product_name": "Eukanuba Gato Cachorro",
+  "marca_verificada": "EUKANUBA",
+  "identidad_confirmada": false,
+  "especie": "Felina",
+  "etapa_de_vida": "Cachorro",
+  "presentaciones_verificadas": null,
+  "atributos_verificados": null,
+  "ingredientes": null,
+  "composicion_nutricional": null,
+  "beneficios_verificados": null,
+  "recomendaciones_del_fabricante": null,
+  "fuentes_consultadas": [
+    {
+      "url": "https://www.eukanuba.com/arg/products/adult-dog-food/eukanuba-adult-large-breed?utm_source=chatgpt.com",
+      "nombre_frecuente": "Sitio Oficial Eukanuba Argentina",
+      "tipo_fuente": "Sitio oficial de fabricante",
+      "hallazgos_respaldados": "La URL provista corresponde a un producto canino (perros adultos de raza grande), por lo que no aporta información válida ni verificable sobre el producto felino Eukanuba Gato Cachorro."
+    }
+  ],
+  "datos_faltantes": [
+    "Ingredientes principales",
+    "Análisis garantizado oficial para la variante felina",
+    "Guía de alimentación o dosificación oficial",
+    "Definición exacta del rango de edad del cachorro felino",
+    "Presentaciones comerciales exactas respaldadas por fuente oficial"
+  ],
+  "contradicciones": [
+    "La URL de fuente oficial provista corresponde a alimento para perros y no a gatos cachorros.",
+    "La meta descripción menciona 'Eukanuba Gatos Kitten' mientras que el nombre comercial es 'Eukanuba Gato Cachorro'."
+  ],
+  "nivel_confianza": "BAJO",
+  "estado_investigacion": "INSUFICIENTE",
+  "requiere_revision_humana": true,
+  "motivo_decision": "No existe evidencia oficial válida en la URL provista para respaldar los atributos técnicos, ingredientes o composición de 'Eukanuba Gato Cachorro', ya que la URL apunta a un producto de perros. Se detectaron contradicciones e inconsistencias críticas.",
+  "accion_recomendada": "REVISION_HUMANA",
+  "intentos_fallidos": [
+    {
+      "url": "https://www.eukanuba.com/arg/products/adult-dog-food/eukanuba-adult-large-breed?utm_source=chatgpt.com",
+      "motivo": "La página pertenece a un producto canino (Adult Large Breed) y no contiene información sobre Eukanuba Gato Cachorro."
+    }
+  ],
+  "informacion_suficiente": false,
+  "evidencia_textual": []
+}

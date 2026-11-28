@@ -1,0 +1,44 @@
+{
+  "product_id": "POC-002",
+  "product_name": "Eukanuba Perro Adulto Raza Grande x15Kg",
+  "scores": {
+    "identificacion": 15,
+    "atributos": 12,
+    "descripcion": 8,
+    "intencion_busqueda": 8,
+    "preguntas_frecuentes": 0,
+    "metadatos_seo": 0
+  },
+  "aeo_score_total": 43,
+  "clasificacion": "DEFICIENTE",
+  "justificacion_por_dimension": {
+    "identificacion": "Se identifica claramente la marca (EUKANUBA), el producto (Eukanuba Perro Adulto Raza Grande) y la presentación (x15Kg). La categoría y el ID son correctos.",
+    "atributos": "Se especifican la etapa de vida (adulto), el tamaño de raza (grande) y el peso (15Kg). Sin embargo, faltan atributos nutricionales clave como porcentaje de proteína, grasa, ingredientes principales y guías de alimentación.",
+    "descripcion": "La descripción actual es extremadamente breve y genérica ('Alimento Eukanuba para perros adultos de razas grandes. Contribuye a la salud articular y muscular.'). Carece de estructura con viñetas (bullet points) y profundidad para motores de respuesta de IA (AEO).",
+    "intencion_busqueda": "Aborda parcialmente la intención transaccional y de salud articular, pero no responde a consultas informativas complejas sobre por qué elegir este alimento, por qué rango de peso se considera raza grande o para qué perros está contraindicado.",
+    "preguntas_frecuentes": "No se incluye ninguna sección de Preguntas Frecuentes (FAQ), lo cual penaliza fuertemente el rendimiento en Answer Engine Optimization (AEO) y fragmentos destacados.",
+    "metadatos_seo": "Tanto el título SEO como la meta descripción se encuentran totalmente vacíos, lo que representa una ausencia crítica de optimización para motores de búsqueda tradicionales."
+  },
+  "fortalezas": [
+    "Identificación de marca y producto clara y estandarizada.",
+    "Información básica de presentación y segmento (perros adultos de raza grande) correcta."
+  ],
+  "debilidades": [
+    "Ausencia total de metadatos SEO (Title y Meta Description).",
+    "Falta de sección de Preguntas Frecuentes (FAQ) optimizada para AEO.",
+    "Descripción comercial pobre, sin estructuración en viñetas ni detalles nutricionales.",
+    "Falta de especificación de ingredientes y beneficios detallados."
+  ],
+  "datos_faltantes": [
+    "Título SEO optimizado",
+    "Meta descripción optimizada",
+    "Información nutricional detallada (proteínas, grasas, calorías)",
+    "Lista de ingredientes principales",
+    "Preguntas frecuentes sobre el producto",
+    "Guía o tabla de alimentación sugerida"
+  ],
+  "inconsistencias": [],
+  "requiere_investigacion": true,
+  "motivo_decision": "Aunque la identidad y los atributos básicos son correctos, el producto presenta una puntuación deficiente (43 puntos), carece por completo de metadatos SEO y de optimización AEO (FAQs, estructura semántica), requiriendo investigación y enriquecimiento de datos a partir de la fuente oficial.",
+  "accion_recomendada": "INVESTIGAR"
+}

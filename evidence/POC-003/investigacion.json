@@ -1,0 +1,44 @@
+{
+  "product_id": "POC-003",
+  "product_name": "Royal Canin Exigent",
+  "marca_verificada": null,
+  "identidad_confirmada": false,
+  "especie": null,
+  "etapa_de_vida": null,
+  "presentaciones_verificadas": [],
+  "atributos_verificados": [],
+  "ingredientes": null,
+  "composicion_nutricional": null,
+  "beneficios_verificados": [],
+  "recomendaciones_del_fabricante": null,
+  "fuentes_consultadas": [],
+  "intentos_fallidos": [
+    {
+      "url": "https://www.royalcanin.com/ar",
+      "motivo": "No se pudo extraer contenido útil del sitio oficial o el buscador para determinar la subvariedad exacta del producto (Aromatic, Savour o Protein)."
+    },
+    {
+      "url": "https://www.google.com/search?q=Royal+Canin+Exigent+gatos+argentina",
+      "motivo": "Uso de motor de búsqueda bloqueado o sin resultados de extracción válidos según las reglas de trazabilidad."
+    }
+  ],
+  "datos_faltantes": [
+    "Marca",
+    "Subtipo exacto de producto (Aromatic Attraction, Savour Sensation o Protein Exigent)",
+    "Descripción del producto",
+    "Título SEO",
+    "Meta descripción",
+    "Atributos nutricionales y guía de alimentación",
+    "Ingredientes y análisis garantizado"
+  ],
+  "contradicciones": [
+    "La categoría actual indica 'ALIMENTOS FELINOS > ROYAL CANIN LINEA SIZE', lo cual es incorrecto ya que la línea Exigent pertenece a preferencias alimentarias (Care / Cat Care Nutrition / Preferencias), no a la línea Size."
+  ],
+  "nivel_confianza": "BAJO",
+  "estado_investigacion": "AMBIGUO",
+  "requiere_revision_humana": true,
+  "motivo_decision": "El nombre 'Royal Canin Exigent' es ambiguo y genérico para el mercado felino, ya que se divide en al menos tres subvariedades distintas (Aromatic, Savour, Protein) sin que la ficha aporte el subtipo comercial exacto de 1,5 kg comercializado en Argentina. No se pudo obtener evidencia oficial válida en la web durante la investigación automatizada.",
+  "accion_recomendada": "REVISION_HUMANA",
+  "informacion_suficiente": false,
+  "evidencia_textual": []
+}

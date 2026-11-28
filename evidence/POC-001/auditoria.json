@@ -1,0 +1,44 @@
+{
+  "product_id": "POC-001",
+  "product_name": "Eukanuba Gato Cachorro",
+  "scores": {
+    "identificacion": 15,
+    "atributos": 10,
+    "descripcion": 15,
+    "intencion_busqueda": 15,
+    "preguntas_frecuentes": 0,
+    "metadatos_seo": 5
+  },
+  "aeo_score_total": 60,
+  "clasificacion": "MEJORABLE",
+  "justificacion_por_dimension": {
+    "identificacion": "Se identifica claramente el nombre, marca, categoría y presentaciones disponibles del producto.",
+    "atributos": "Se mencionan presentaciones y algunos beneficios generales, pero faltan atributos técnicos estructurados (ingredientes principales, análisis garantizado, porcentaje de proteína, etapa exacta en meses).",
+    "descripcion": "La descripción es fluida y menciona beneficios funcionales (huesos, articulaciones, sistema inmune, prebióticos), pero carece de estructura con viñetas (bullet points) para facilitar el rastreo de las IA.",
+    "intencion_busqueda": "Responde parcialmente a consultas transaccionales e informacionales sobre alimentación de gatitos, aunque carece de especificaciones técnicas profundas para AEO.",
+    "preguntas_frecuentes": "No se incluye ninguna sección de preguntas frecuentes (FAQ) estructurada para motores de respuesta basados en IA.",
+    "metadatos_seo": "El título SEO incluye marca y producto, pero la meta descripción menciona 'Eukanuba Gatos Kitten' (inconsistencia con el nombre del producto) y hace referencia a perros en la URL fuente oficial proporcionada."
+  },
+  "fortalezas": [
+    "Nombre de producto y marca claramente identificables.",
+    "Descripción detallada de los beneficios funcionales para la salud del cachorro."
+  ],
+  "debilidades": [
+    "Ausencia total de una sección de preguntas frecuentes (FAQ).",
+    "Falta de atributos técnicos estructurados (ingredientes, análisis garantizado).",
+    "Inconsistencia crítica en la URL de fuente oficial provista (apunta a alimento para perros adultos de raza grande en lugar de gatos cachorros)."
+  ],
+  "datos_faltantes": [
+    "Ingredientes principales",
+    "Análisis garantizado (proteína bruta, grasa, fibra, humedad)",
+    "Guía de alimentación o dosificación",
+    "Definición exacta del rango de edad del cachorro"
+  ],
+  "inconsistencias": [
+    "La meta descripción utiliza el término 'Kitten' mientras que el nombre del producto es 'Eukanuba Gato Cachorro'.",
+    "La URL de fuente oficial provista corresponde a alimento para perros ('adult-dog-food') y no a gatos cachorros."
+  ],
+  "requiere_investigacion": true,
+  "motivo_decision": "Existen inconsistencias críticas entre la identidad del producto, la meta descripción y la URL de fuente oficial provista (que apunta a comida de perros), además de la ausencia de datos técnicos verificables.",
+  "accion_recomendada": "INVESTIGAR"
+}

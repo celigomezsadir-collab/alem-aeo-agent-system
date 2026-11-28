@@ -1,0 +1,97 @@
+{
+  "product_id": "POC-002",
+  "product_name": "Eukanuba Perro Adulto Raza Grande x15Kg",
+  "marca": "EUKANUBA",
+  "descripcion_optimizada": "<h2>Alimento balanceado Eukanuba Perro Adulto Raza Grande x15Kg</h2>\n<p>El alimento balanceado <strong>Eukanuba Perro Adulto Raza Grande x15Kg</strong> está formulado específicamente para satisfacer las necesidades nutricionales de perros adultos de razas grandes y gigantes. Este producto aporta una nutrición completa y equilibrada orientada a mantener la vitalidad y el bienestar general de tu mascota en su etapa adulta.</p>\n\n<h3>Destinatarios del producto</h3>\n<p>Diseñado para perros adultos de más de 12 meses de edad en razas grandes (que en su etapa adulta pesan más de 25 kg) o más de 24 meses para razas gigantes (que pesan más de 50 kg).</p>\n\n<h3>Beneficios principales</h3>\n<ul>\n  <li><strong>Cuerpo:</strong> Contiene proteínas animales que promueven músculos fuertes y sin grasa (Declaración del fabricante: Clínicamente comprobado).</li>\n  <li><strong>Energía:</strong> Los carbohidratos proveen energía que ayuda a mantener niveles de actividad saludables (Declaración del fabricante: Clínicamente comprobado).</li>\n  <li><strong>Piel y Pelaje:</strong> Niveles óptimos de ácidos grasos Omega 6 y Omega 3 para promover la salud de la piel y el pelaje (Declaración del fabricante: Clínicamente comprobado).</li>\n  <li><strong>Mente:</strong> El DHA ayuda nutricionalmente al desarrollo saludable del cerebro (Declaración del fabricante: Clínicamente comprobado).</li>\n  <li><strong>Dientes limpios y encías saludables:</strong> La tecnología DentaDefense reduce la formación de sarro en hasta un 55% en 28 días (Declaración del fabricante: Clínicamente comprobado).</li>\n  <li><strong>Salud articular:</strong> Aporte de glucosamina natural proveniente de harina de subproductos de pollo.</li>\n</ul>\n\n<h3>Ingredientes</h3>\n<p>Harina de subproductos de pollo (fuente natural de glucosamina), harina de maíz, trigo integral molido, sorgo integral molido, cebada integral molida, grasa de pollo, harina de pescado, pulpa de remolacha seca, sabor natural a cerdo y/o pollo (hidrolizado de subproductos de cerdo y/o pollo), producto de huevo seco, cloruro de potasio, sal, politrifosfato de sodio, vitaminas (suplemento de vitamina E, ácido ascórbico, beta caroteno, acetato de vitamina A, pantotenato de calcio, biotina, suplemento de vitamina B12, mononitrato de tiamina, niacina, suplemento de riboflavina, hidrocloruro de piridoxina, suplemento de vitamina D3, ácido fólico), minerales (sulfato ferroso, óxido de zinc, sulfato de manganeso, sulfato de cobre, óxido manganoso, iodato de calcio, carbonato de cobalto), semillas de lino molidas, cloruro de colina, antioxidantes (BHA y BHT), fructooligosacáridos, DL-metionina.</p>\n\n<h3>Composición nutricional</h3>\n<p>Proteína Cruda (mín.): 22%; Extracto Etéreo (mín.): 12%; Fibra Cruda (máx.): 5%; Minerales (máx.): 8,5%; Humedad (máx.): 10%; Calcio (mín.): 0,9%, (máx.): 1,5%; Fósforo (mín.): 0,7%, (máx.): 1,2%. Valor Energético promedio: 3.567,7 kcal/kg.</p>\n\n<h3>Recomendaciones de uso</h3>\n<p>Guía de alimentación diaria según peso del perro (kg) - Gramos/día orientativos:</p>\n<ul>\n  <li>25 kg: 285 g</li>\n  <li>30 kg: 325 g</li>\n  <li>35 kg: 365 g</li>\n  <li>40 kg: 405 g</li>\n  <li>45 kg: 440 g</li>\n  <li>50 kg: 475 g</li>\n  <li>55 kg: 510 g</li>\n  <li>60 kg: 545 g</li>\n  <li>65 kg: 580 g</li>\n  <li>70 kg: 615 g</li>\n</ul>",
+  "atributos_estructurados": {
+    "especie": "Canina",
+    "etapa_de_vida": "Perros adultos de más de 12 meses (razas grandes) o 24 meses (razas gigantes)",
+    "tamano_raza": "Grande y Gigante (más de 25 kg en adultez)",
+    "presentacion": "15Kg",
+    "marca": "Eukanuba"
+  },
+  "beneficios_verificados": [
+    "Proteínas animales para promover músculos fuertes y sin grasa",
+    "Carbohidratos para proveer energía y mantener niveles de actividad saludables",
+    "Niveles óptimos de ácidos grasos Omega 6 y Omega 3 para piel y pelaje",
+    "DHA para el desarrollo saludable del cerebro",
+    "Tecnología DentaDefense para reducir la formación de sarro en hasta un 55% en 28 días",
+    "Aporte de glucosamina natural para la salud articular"
+  ],
+  "preguntas_frecuentes": [
+    {
+      "pregunta": "¿A partir de qué edad y peso se recomienda Eukanuba Perro Adulto Raza Grande?",
+      "respuesta": "Está recomendado para perros adultos de más de 12 meses de edad en razas grandes (que pesen más de 25 kg en su etapa adulta) o de más de 24 meses para razas gigantes (más de 50 kg)."
+    },
+    {
+      "pregunta": "¿Qué beneficios aporta la tecnología DentaDefense en este alimento?",
+      "respuesta": "La tecnología DentaDefense ayuda a mantener dientes limpios y encías saludables, reduciendo la formación de sarro en hasta un 55% en un período de 28 días, según declaraciones respaldadas por el fabricante."
+    },
+    {
+      "pregunta": "¿Cómo contribuye este alimento a la salud articular de los perros de raza grande?",
+      "respuesta": "El producto incluye un aporte de glucosamina natural proveniente de harina de subproductos de pollo, ingrediente que acompaña las necesidades nutricionales de las articulaciones en perros de gran porte."
+    },
+    {
+      "pregunta": "¿Cuál es la cantidad diaria recomendada para un perro de 30 kg?",
+      "respuesta": "La guía de alimentación diaria recomendada por el fabricante para un perro de 30 kg es de aproximadamente 325 gramos por día, ajustándose según la actividad y metabolismo del animal."
+    }
+  ],
+  "titulo_seo": "Eukanuba Perro Adulto Raza Grande 15Kg | Veterinaria Alem",
+  "meta_descripcion_seo": "Alimento balanceado Eukanuba Perro Adulto Raza Grande x15Kg. Nutrición completa con DentaDefense y glucosamina natural. Conocé sus beneficios y guía.",
+  "palabras_clave_objetivo": [
+    "Eukanuba Perro Adulto Raza Grande",
+    "Eukanuba 15Kg",
+    "alimento balanceado perro raza grande",
+    "Eukanuba adulto razas grandes"
+  ],
+  "intenciones_de_busqueda": [
+    "Informacional (conocer ingredientes, beneficios y porciones para perros grandes)",
+    "Transaccional (comprar alimento específico Eukanuba Raza Grande de 15Kg)"
+  ],
+  "mejoras_aplicadas": [
+    "Estructuración de la descripción con subtítulos semánticos e información nutricional detallada.",
+    "Incorporación de preguntas frecuentes orientadas a AEO con datos verificados del fabricante.",
+    "Creación de metadatos SEO optimizados (título y meta descripción).",
+    "Inclusión de especificaciones técnicas, ingredientes, análisis garantizado y guías de alimentación."
+  ],
+  "fuentes_utilizadas": [
+    {
+      "url": "https://www.eukanuba.com/arg/products/adult-dog-food/eukanuba-adult-large-breed",
+      "nombre_fuente": "Sitio Oficial Eukanuba Argentina",
+      "tipo_fuente": "Sitio web oficial del fabricante",
+      "hallazgos_respaldados": "Identidad del producto, presentaciones disponibles (15Kg y 3Kg), descripción, lista completa de ingredientes, análisis garantizado, valor energético, beneficios específicos con tecnología DentaDefense y tabla de guía de alimentación diaria."
+    }
+  ],
+  "trazabilidad_de_afirmaciones": [
+    {
+      "afirmacion": "Proteínas animales para promover músculos fuertes y sin grasa",
+      "fuente": "Sitio Oficial Eukanuba Argentina",
+      "evidencia": "Declaración del fabricante: Clínicamente comprobado en sección Cuerpo"
+    },
+    {
+      "afirmacion": "Tecnología DentaDefense reduce la formación de sarro en hasta un 55% en 28 días",
+      "fuente": "Sitio Oficial Eukanuba Argentina",
+      "evidencia": "Declaración del fabricante: Clínicamente comprobado en sección Dientes limpios y encías saludables"
+    },
+    {
+      "afirmacion": "Análisis garantizado y lista de ingredientes",
+      "fuente": "Sitio Oficial Eukanuba Argentina",
+      "evidencia": "Datos técnicos extraídos de la ficha oficial del producto"
+    }
+  ],
+  "datos_pendientes": [],
+  "observaciones_para_el_revisor": "Contenido generado íntegramente a partir de la información oficial verificada en el sitio del fabricante para Eukanuba Argentina. No se incluyeron afirmaciones comerciales prohibidas (precios, stock, envíos). Requiere revisión y aprobación humana antes de su publicación en Tiendanube.",
+  "requiere_aprobacion_humana": true,
+  "estado_contenido": "PENDIENTE_APROBACION",
+  "motivo_estado": "Contenido generado y estructurado con éxito a partir de fuentes verificadas, cumpliendo criterios SEO y AEO, pendiente de validación final por el equipo humano.",
+  "alcance_optimizacion": "COMPLETA",
+  "fuentes_consultadas": [
+    {
+      "url": "https://www.eukanuba.com/arg/products/adult-dog-food/eukanuba-adult-large-breed",
+      "nombre_fuente": "Sitio Oficial Eukanuba Argentina",
+      "tipo_fuente": "Sitio web oficial del fabricante",
+      "hallazgos_respaldados": "Identidad del producto, presentaciones disponibles (15Kg y 3Kg), descripción, lista completa de ingredientes, análisis garantizado, valor energético, beneficios específicos con tecnología DentaDefense y tabla de guía de alimentación diaria."
+    }
+  ],
+  "intentos_fallidos": []
+}

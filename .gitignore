@@ -1,0 +1,30 @@
+
+# Credenciales
+.env
+.env.*
+!.env.example
+credentials/
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# CrewAI
+.crewai/
+report.md
+
+# Resultados temporales y logs
+outputs/
+*.log
+*.log.txt
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
+local_backup/

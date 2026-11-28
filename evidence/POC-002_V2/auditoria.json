@@ -1,0 +1,43 @@
+{
+  "product_id": "POC-002",
+  "product_name": "Eukanuba Perro Adulto Raza Grande x15Kg",
+  "scores": {
+    "identificacion": 15,
+    "atributos": 12,
+    "descripcion": 5,
+    "intencion_busqueda": 8,
+    "preguntas_frecuentes": 0,
+    "metadatos_seo": 0
+  },
+  "aeo_score_total": 40,
+  "clasificacion": "DEFICIENTE",
+  "justificacion_por_dimension": {
+    "identificacion": "Se identifica claramente el nombre del producto, la marca (EUKANUBA), la categoría y la presentación (15Kg), cumpliendo con las entidades principales.",
+    "atributos": "Se menciona el tipo de mascota (perro adulto), tamaño (raza grande) y peso (15Kg), pero faltan atributos nutricionales clave para AEO como ingredientes principales, porcentaje de proteína, etapa exacta de vida y guías de alimentación.",
+    "descripcion": "La descripción actual es extremadamente breve, carente de estructura HTML (sin viñetas ni subtítulos) y no proporciona suficiente profundidad para satisfacer algoritmos de motores de respuesta o intenciones de compra complejas.",
+    "intencion_busqueda": "Aborda parcialmente la intención informacional y transaccional básica para dueños de perros grandes, pero carece de detalles sobre beneficios específicos, salud articular (mencionada vagamente) o perfil de consumidor ideal.",
+    "preguntas_frecuentes": "No se incluye ninguna sección de Preguntas Frecuentes (FAQ), lo cual es crítico para la optimización en motores de respuesta basados en IA (AEO).",
+    "metadatos_seo": "Ausencia total de título SEO (title tag) y meta descripción optimizados."
+  },
+  "fortalezas": [
+    "Identificación clara de marca, producto y presentación.",
+    "Categorización correcta dentro del catálogo."
+  ],
+  "debilidades": [
+    "Descripción excesivamente genérica y corta.",
+    "Ausencia total de metadatos SEO.",
+    "Falta de sección de preguntas frecuentes (FAQ).",
+    "Falta de detalles nutricionales y técnicos."
+  ],
+  "datos_faltantes": [
+    "Lista de ingredientes",
+    "Análisis garantizado (proteína bruta, grasas, fibras)",
+    "Beneficios detallados de salud articular (glucosamina, condroitina)",
+    "Guía de alimentación recomendada según peso",
+    "Título SEO y meta descripción"
+  ],
+  "inconsistencias": [],
+  "requiere_investigacion": true,
+  "motivo_decision": "A pesar de tener clara la identidad base del producto, la ficha posee un puntaje inferior a 50 puntos (DEFICIENTE), carece de metadatos, estructura y datos nutricionales esenciales para AEO, requiriendo validación con la fuente oficial para enriquecer el contenido.",
+  "accion_recomendada": "INVESTIGAR"
+}
